@@ -4,6 +4,8 @@
 
 <p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/black-hole-eye-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-black-hole-eye-phone.webp?v=c0044434"><img src="../../assets/readme/tile-video-black-hole-eye.webp?v=631900c4" alt="Black hole eye, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/abstract/black-hole-eye-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-black-hole-eye-phone.png?v=92a35d34"><img src="../../assets/readme/tile-picture-black-hole-eye.png?v=7c7eed17" alt="Black hole eye, download the picture" width="50%"></picture></a></p>
 
+<p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/cyan-alien-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-cyan-alien-phone.webp?v=98d0e833"><img src="../../assets/readme/tile-video-cyan-alien.webp?v=844a98dc" alt="Cyan alien, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/abstract/cyan-alien-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-cyan-alien-phone.png?v=5ccf58c0"><img src="../../assets/readme/tile-picture-cyan-alien.png?v=2124a68c" alt="Cyan alien, download the picture" width="50%"></picture></a></p>
+
 <br>
 
 [← All folders](../../README.md#download)

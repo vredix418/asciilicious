@@ -9,7 +9,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 <br>
 <br>
 
-<img src="assets/readme/reel.webp?v=865c1dc9" alt="All wallpapers, one after another" width="100%">
+<img src="assets/readme/reel.webp?v=bebb72dd" alt="All wallpapers, one after another" width="100%">
 
 <br>
 <br>
@@ -33,4 +33,4 @@ The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop
 
 [<img src="assets/readme/folder-liquified.webp?v=96660108" alt="Liquified, one wallpaper" width="100%">](wallpapers/liquified)
 
-[<img src="assets/readme/folder-abstract.webp?v=a5483671" alt="Abstract, two wallpapers" width="100%">](wallpapers/abstract)
+[<img src="assets/readme/folder-abstract.webp?v=c60ff386" alt="Abstract, three wallpapers" width="100%">](wallpapers/abstract)
