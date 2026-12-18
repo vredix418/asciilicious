@@ -23,7 +23,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 
 ## Download
 
-The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop and as a 4K picture.
+The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop and as a 4K picture, in landscape, portrait or both.
 
 [<img src="assets/readme/folder-anime.webp?v=e5ae53c8" alt="Anime, two wallpapers" width="100%">](wallpapers/anime)
 
@@ -34,3 +34,7 @@ The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop
 [<img src="assets/readme/folder-liquified.webp?v=96660108" alt="Liquified, one wallpaper" width="100%">](wallpapers/liquified)
 
 [<img src="assets/readme/folder-abstract.webp?v=c60ff386" alt="Abstract, three wallpapers" width="100%">](wallpapers/abstract)
+
+[<img src="assets/readme/folder-comics.webp?v=609d2db2" alt="Comics, one wallpaper" width="100%">](wallpapers/comics)
+
+[<img src="assets/readme/folder-games.webp?v=dac1bfcf" alt="Games, one wallpaper" width="100%">](wallpapers/games)
