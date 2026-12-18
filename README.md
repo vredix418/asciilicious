@@ -9,7 +9,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 <br>
 <br>
 
-<img src="assets/readme/reel.webp?v=e79c3602" alt="All wallpapers, one after another" width="100%">
+<img src="assets/readme/reel.webp?v=0bfcfda1" alt="All wallpapers, one after another" width="100%">
 
 <br>
 <br>
@@ -25,7 +25,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 
 The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop and as a 4K picture, in landscape, portrait or both.
 
-[<img src="assets/readme/folder-anime.webp?v=e5ae53c8" alt="Anime, two wallpapers" width="100%">](wallpapers/anime)
+[<img src="assets/readme/folder-anime.webp?v=ff956b7a" alt="Anime, three wallpapers" width="100%">](wallpapers/anime)
 
 [<img src="assets/readme/folder-fantasy.webp?v=89cc4cb4" alt="Fantasy, one wallpaper" width="100%">](wallpapers/fantasy)
 
@@ -35,6 +35,6 @@ The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop
 
 [<img src="assets/readme/folder-abstract.webp?v=c60ff386" alt="Abstract, three wallpapers" width="100%">](wallpapers/abstract)
 
-[<img src="assets/readme/folder-comics.webp?v=609d2db2" alt="Comics, one wallpaper" width="100%">](wallpapers/comics)
+[<img src="assets/readme/folder-comics.webp?v=82cea2db" alt="Comics, two wallpapers" width="100%">](wallpapers/comics)
 
 [<img src="assets/readme/folder-games.webp?v=dac1bfcf" alt="Games, one wallpaper" width="100%">](wallpapers/games)

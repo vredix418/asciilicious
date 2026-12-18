@@ -2,6 +2,8 @@
 
 <p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/doom-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-doom-phone.webp?v=09246244"><img src="../../assets/readme/tile-video-doom.webp?v=b3416879" alt="Doom, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/comics/doom-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-doom-phone.png?v=0bdfbc26"><img src="../../assets/readme/tile-picture-doom.png?v=b330d44c" alt="Doom, download the picture" width="50%"></picture></a></p>
 
+<p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/miles-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-miles-phone.webp?v=2bbf9b99"><img src="../../assets/readme/tile-video-miles.webp?v=ae407397" alt="Miles, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/comics/miles-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-miles-phone.png?v=2c163fa4"><img src="../../assets/readme/tile-picture-miles.png?v=d928a55e" alt="Miles, download the picture" width="50%"></picture></a></p>
+
 <br>
 
 [← All folders](../../README.md#download)
