@@ -9,7 +9,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 <br>
 <br>
 
-<img src="assets/readme/reel.webp?v=bebb72dd" alt="All wallpapers, one after another" width="100%">
+<img src="assets/readme/reel.webp?v=e79c3602" alt="All wallpapers, one after another" width="100%">
 
 <br>
 <br>
