@@ -33,7 +33,7 @@ The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop
 
 [<img src="assets/readme/folder-liquified.webp?v=96660108" alt="Liquified, one wallpaper" width="100%">](wallpapers/liquified)
 
-[<img src="assets/readme/folder-abstract.webp?v=7c506532" alt="Abstract, three wallpapers" width="100%">](wallpapers/abstract)
+[<img src="assets/readme/folder-abstract.webp?v=c60ff386" alt="Abstract, three wallpapers" width="100%">](wallpapers/abstract)
 
 [<img src="assets/readme/folder-comics.webp?v=82cea2db" alt="Comics, two wallpapers" width="100%">](wallpapers/comics)
 
