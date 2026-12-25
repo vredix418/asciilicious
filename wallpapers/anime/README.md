@@ -6,6 +6,8 @@
 
 <p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/skeleton-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-skeleton-phone.webp?v=f06dd95b"><img src="../../assets/readme/tile-video-skeleton.webp?v=921b8093" alt="Skeleton, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/anime/skeleton-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-skeleton-phone.png?v=889e79e6"><img src="../../assets/readme/tile-picture-skeleton.png?v=65074969" alt="Skeleton, download the picture" width="50%"></picture></a></p>
 
+<p><a href="https://github.com/vredix418/asciilicious/releases/latest/download/pinkeye-3840x2160.mp4"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-video-pinkeye-phone.webp?v=4be85505"><img src="../../assets/readme/tile-video-pinkeye.webp?v=a891bdb9" alt="Pinkeye, download the video" width="50%"></picture></a><a href="https://github.com/vredix418/asciilicious/raw/main/wallpapers/anime/pinkeye-3840x2160.png"><picture><source media="(max-width: 480px)" srcset="../../assets/readme/tile-picture-pinkeye-phone.png?v=399cfcc8"><img src="../../assets/readme/tile-picture-pinkeye.png?v=8e4772d5" alt="Pinkeye, download the picture" width="50%"></picture></a></p>
+
 <br>
 
 [← All folders](../../README.md#download)
