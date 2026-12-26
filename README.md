@@ -9,7 +9,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 <br>
 <br>
 
-<img src="assets/readme/reel.webp?v=eae86a35" alt="All wallpapers, one after another" width="100%">
+<img src="assets/readme/reel.webp?v=b1c74430" alt="All wallpapers, one after another" width="100%">
 
 <br>
 <br>
@@ -25,7 +25,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 
 The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop and as a 4K picture, in landscape, portrait or both.
 
-[<img src="assets/readme/folder-anime.webp?v=0c84e100" alt="Anime, four wallpapers" width="100%">](wallpapers/anime)
+[<img src="assets/readme/folder-anime.webp?v=039bb251" alt="Anime, five wallpapers" width="100%">](wallpapers/anime)
 
 [<img src="assets/readme/folder-fantasy.webp?v=89cc4cb4" alt="Fantasy, one wallpaper" width="100%">](wallpapers/fantasy)
 
