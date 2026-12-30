@@ -15,7 +15,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 <br>
 <br>
 
-<picture><source media="(max-width: 480px)" srcset="assets/readme/disclaimer-phone.svg?v=03a37538"><img src="assets/readme/disclaimer.svg?v=a29f9110" alt="Before you download. A private collection: this repository is run by one private person, not by a company or organisation. It is separate from the OpenVuture website and shop. Nothing here is sold and no money is made from it. Where the pictures come from: the source pictures are a mix: some are my own renders made with Blender or other render software, others were collected over time from public wallpaper collections, repositories and download sites such as MoeWalls. Most of those places name no original author, so there is no source I could name here. Every wallpaper was rendered again from scratch, frame by frame, in ASCII characters; it is not a filter laid over the original. No rights claimed: I claim no rights to the original artworks, characters, names or logos shown. They belong to their owners. Showing them is neither a collaboration nor an advertisement, and no owner has endorsed this collection. Personal use only: free to download for personal, non-commercial use, at your own risk and without any warranty. Rights holders: if you own something shown here and want it removed, open an issue and it comes down right away. New wallpapers: this repository is updated regularly, so come back now and then for new ASCII wallpapers." width="100%"></picture>
+<picture><source media="(max-width: 480px)" srcset="assets/readme/disclaimer-phone.svg?v=b78aebff"><img src="assets/readme/disclaimer.svg?v=65b7a7f9" alt="Before you download. A private collection: this repository is run by one private person, not by a company or organisation. Nothing here is sold and no money is made from it. Where the pictures come from: the source pictures are a mix: some are my own renders made with Blender or other render software, others were collected over time from public wallpaper collections, repositories and download sites such as MoeWalls. Most of those places name no original author, so there is no source I could name here. Every wallpaper was rendered again from scratch, frame by frame, in ASCII characters; it is not a filter laid over the original. No rights claimed: I claim no rights to the original artworks, characters, names or logos shown. They belong to their owners. Showing them is neither a collaboration nor an advertisement, and no owner has endorsed this collection. Personal use only: free to download for personal, non-commercial use, at your own risk and without any warranty. Rights holders: if you own something shown here and want it removed, open an issue and it comes down right away. New wallpapers: this repository is updated regularly, so come back now and then for new ASCII wallpapers." width="100%" align="top"></picture>
 
 <br>
 <br>
@@ -23,7 +23,7 @@ Animated ASCII wallpapers in 4K, free for personal use.
 
 ## Download
 
-The wallpapers are sorted into folders. Every wallpaper comes as a 4K video loop and as a 4K picture, in landscape, portrait or both.
+The wallpapers are sorted into folders. Every wallpaper comes as a video loop and as a picture, in 4K for desktops and in a smaller size for phones.
 
 [<img src="assets/readme/folder-anime.webp?v=039bb251" alt="Anime, five wallpapers" width="100%">](wallpapers/anime)
 
